@@ -6,6 +6,7 @@ Software engineering student at 1337 (42 Network), building projects in **system
 **Stack:** C · Python · Linux · Git · Data Structures & Algorithms · Memory Management · OOP · Debugging & Optimization
 
 **Featured projects**
+- 🔹 [**RAG-against-the-machine**](#) — Retrieval-Augmented Generation system that answers questions about a codebase.
 - 🔹 [**a_maze_ing**](#) — terminal-based maze generator/solver exploring graph theory and procedural generation
 - 🔹 [**push_swap**](#) — sorting algorithm optimized for minimal instructions
 - 🔹 [**libft**](#) — custom C standard library, built from scratch
