@@ -1,7 +1,7 @@
 [![smoustaj's 42 stats](https://badge.mediaplus.ma/greenbinary/smoustaj)](https://github.com/oakoudad/badge42)
 ## 👋 Hi, I'm Souhaib Moustajib<br><br>🚀 Software Developer | Computer Science Student | Problem Solver
 
-Software engineering student at 1337 (42 Network), building projects in **systems programming, algorithms, and C/Python**. I like breaking problems down into clean, well-documented solutions — one commit at a time.
+Software engineering student at 1337 (42 Network), building projects in **systems programming, algorithms, C/Python, and AI**. I like breaking problems down into clean, well-documented solutions — one commit at a time.
 
 **Stack:** C · Python · Linux · Git · Data Structures & Algorithms · Memory Management · OOP · Debugging & Optimization
 
